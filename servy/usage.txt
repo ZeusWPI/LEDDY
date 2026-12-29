@@ -18,4 +18,7 @@ Commands:
     Option text_trailingWhitespace <columns>
     Option text_scrollDirection 1
     Option text_scrollDirection -1
+
+Text and ScrollingText accept \x80 (heart), \x81\x82 (Zeus logo),
+\x83 (smiley), \x84 (star) and \\ (literal backslash).
 ----

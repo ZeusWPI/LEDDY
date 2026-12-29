@@ -33,6 +33,13 @@ Commands:
     Option text_scrollDirection -1
 ```
 
+### Special characters
+
+In both `Text` and `ScrollingText`, use `\xHH` for a font byte from `80` to `FF` in
+hexadecimal. For example, `Text I \x80 \x81\x82` displays a heart followed by the
+two halves of the Zeus logo. Use `\x83` for a smiley and `\x84` for a star.
+Only bytes with a glyph in the font light up. Type `\\` for a literal backslash.
+
 ### Hardware
 
 - ESP8266 aka Servy: handles outside communication
